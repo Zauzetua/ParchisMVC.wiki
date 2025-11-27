@@ -11,8 +11,8 @@
 ---
 
 ## C. Descripción del Estilo Arquitectónico Asignado
-*(Texto descriptivo del estilo arquitectónico)*
-
+Este estilo arquitectónico "Pipes and Filters" se caracteriza por dividir un proceso en pequeñas partes, estas acciones son conocidas como Filters. Dichos filters 
+ 
 ---
 
 ## D. Explicación del Estilo Arquitectónico y su Aplicación en el Proyecto
