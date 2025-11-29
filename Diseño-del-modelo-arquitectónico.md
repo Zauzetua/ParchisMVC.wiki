@@ -56,3 +56,5 @@
 * **Inmutabilidad en meta:** Las fichas que han alcanzado el estado *CASA* o meta ya no pueden realizar movimientos.
 * **Captura de piezas:** Lógica para "comer" fichas oponentes y regresarlas a *BASE*.
 * **Condición de término:** Determinación de victoria y derrota al completar el recorrido.
+
+**La mayoria de estas reglas de negocio son hechas y validadas en el Servicio, estas clases son entidades. Es el servicio quien se encarga de llevarlas a cabo.**
