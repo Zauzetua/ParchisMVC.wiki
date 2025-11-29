@@ -3,7 +3,7 @@
 ## A. Diagrama de Componentes General
 <img width="1168" height="677" alt="DiagramaComponentesCava" src="https://github.com/user-attachments/assets/8d0bda7c-ac4c-4f17-8f03-04ce9165248f" />
 LINK: https://drive.google.com/file/d/12Yr9VfVNF-hBWznXr8g0eKGcgmQ2mlKn/view?usp=sharing
----
+
 
 ## B. Diagrama de Despliegue
 <img width="1657" height="758" alt="image" src="https://github.com/user-attachments/assets/cb6e396e-6a51-4f4b-9dab-3fa604eaa9ff" />
