@@ -14,6 +14,7 @@ Clases que representan entidades puras del juego. Su responsabilidad es la de re
 * `Jugador`
 * `EstadoSala`
 * `ColorJugador`
+* `ServicioJuego`: Esta clase es mas bien un intermediario, contiene la logica de negocios concentrada. Utiliza las otras entidades
 
 ### iii. ¿Qué clase(s) pertenecen a la Vista?
 Clases que son, en su mayoría, JForms; representan lo visual del sistema. Su responsabilidad y propósito es la de interactuar de primera mano con el usuario, mostrarle los movimientos e interpretar lo devuelto por el controller:
