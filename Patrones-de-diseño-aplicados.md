@@ -2,8 +2,8 @@
 
 ### i. Diagrama UML simple
 *(Clases: Modelo, Vista, Controlador)*
+<img width="1866" height="828" alt="DiagramaMVC2" src="https://github.com/user-attachments/assets/a27b29ba-2264-4a9a-8fb5-2f27cdaa349e" />
 
-![DiagramaMVCAbigail](https://github.com/user-attachments/assets/e3c4c8a4-090f-459c-a7f9-b0e784d100f6)
 
 ### ii. ¿Qué clase(s) pertenecen al Modelo?
 Clases que representan entidades puras del juego. Su responsabilidad es la de representar las entidades reales en el código. Son usadas por todos los demás componentes y no dependen de otra capa externa:
@@ -16,8 +16,10 @@ Clases que representan entidades puras del juego. Su responsabilidad es la de re
 
 ### iii. ¿Qué clase(s) pertenecen a la Vista?
 Clases que son, en su mayoría, JForms; representan lo visual del sistema. Su responsabilidad y propósito es la de interactuar de primera mano con el usuario, mostrarle los movimientos e interpretar lo devuelto por el controller:
-* `Vista`
-* `GameEvents`
+* `Sala`
+* `GameEvents (Interfaz de eventos)`
+* `Juego`
+* `RegistroJF`
 
 ### iv. ¿Qué clase(s) pertenecen al Controlador?
 Esta única clase orquesta, recibe y envía los movimientos y acciones hechas por el cliente. Utiliza otros componentes para ello, tales como el servicio:
