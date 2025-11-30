@@ -18,7 +18,6 @@ Clases que representan entidades puras del juego. Su responsabilidad es la de re
 Clases que son, en su mayoría, JForms; representan lo visual del sistema. Su responsabilidad y propósito es la de interactuar de primera mano con el usuario, mostrarle los movimientos e interpretar lo devuelto por el controller:
 * `Vista`
 * `GameEvents`
-* *Faltan las demás, esperando el diagrama...*
 
 ### iv. ¿Qué clase(s) pertenecen al Controlador?
 Esta única clase orquesta, recibe y envía los movimientos y acciones hechas por el cliente. Utiliza otros componentes para ello, tales como el servicio:
