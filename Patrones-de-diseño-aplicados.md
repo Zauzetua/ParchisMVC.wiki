@@ -39,6 +39,8 @@ Ayuda debido a que permite separar las responsabilidades en el diseño y arquite
 ### i. Diagrama de secuencia o flujo
 
 <img width="2422" height="2430" alt="DiagramaFlujoDispatcher" src="https://github.com/user-attachments/assets/8299d94a-f7d2-4d39-b218-9ed86598781a" />
+LINK: https://drive.google.com/file/d/1KqPihz-cAT9jHfiU4xIhmMx-HDvgU_a4/view?usp=sharing
+
 
 ### ii. Descripción del componente Dispatcher
 El Dispatcher en nuestro sistema está enfocado e implementado dentro de la arquitectura **Pipes and Filters**.
