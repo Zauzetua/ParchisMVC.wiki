@@ -3,6 +3,7 @@
 ### i. Diagrama UML simple
 *(Clases: Modelo, Vista, Controlador)*
 <img width="1866" height="828" alt="DiagramaMVC2" src="https://github.com/user-attachments/assets/a27b29ba-2264-4a9a-8fb5-2f27cdaa349e" />
+LINK: https://drive.google.com/file/d/1hKw_rSNyLsAhLGBOe8-yy3gB8qL2GhHz/view?usp=sharing
 
 
 ### ii. ¿Qué clase(s) pertenecen al Modelo?
